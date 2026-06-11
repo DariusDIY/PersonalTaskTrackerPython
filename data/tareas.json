@@ -1,0 +1,51 @@
+[
+    {
+        "id": 1,
+        "tarea": "Estudiar Física",
+        "categoria": 1,
+        "prioridad": 1,
+        "completada": true
+    },
+    {
+        "id": 2,
+        "tarea": "Visita Médica",
+        "categoria": 3,
+        "prioridad": 1,
+        "completada": true
+    },
+    {
+        "id": 3,
+        "tarea": "Entregar informe anual",
+        "categoria": 2,
+        "prioridad": 2,
+        "completada": false
+    },
+    {
+        "id": 4,
+        "tarea": "Correr",
+        "categoria": 3,
+        "prioridad": 3,
+        "completada": false
+    },
+    {
+        "id": 5,
+        "tarea": "Cocinar",
+        "categoria": 3,
+        "prioridad": 1,
+        "completada": true
+    },
+    {
+        "id": 6,
+        "tarea": "Crear videotutorial",
+        "categoria": 2,
+        "prioridad": 1,
+        "completada": false
+    },
+    {
+        "id": 7,
+        "tarea": "Crear informe Mensual",
+        "categoria": 2,
+        "prioridad": 1,
+        "completada": false
+    }
+]
